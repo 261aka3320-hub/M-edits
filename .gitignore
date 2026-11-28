@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+*.mp4
+*.mov
+.env
+.venv/
+venv/
